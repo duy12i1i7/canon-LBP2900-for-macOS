@@ -4,7 +4,7 @@
 
 🇬🇧 English &nbsp;|&nbsp; [🇻🇳 Tiếng Việt](README.vi.md)
 
-Works on **Apple Silicon (M1/M2/M3/M4) and Intel** Macs across modern macOS
+Works on **Apple Silicon (M1/M2/M3/M4/M5) and Intel** Macs across modern macOS
 (Sonoma, Sequoia, Tahoe — macOS 14 / 15 / 26). If you were looking for a
 **Canon 2900 Mac driver**, **Canon LBP2900 macOS driver**, **LBP-2900 / LBP2900B
 driver for Mac**, or **how to install the Canon LBP2900 on macOS / Apple Silicon** —
